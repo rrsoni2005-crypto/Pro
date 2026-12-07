@@ -1,0 +1,6 @@
+{
+  "name": "ProCut Studio",
+  "description": "Professional manual multi-track video editor for Android with Media3 hardware-accelerated preview, OpenGL filters, transitions, text and audio mixing, keyframes, and watermark-free MP4 export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

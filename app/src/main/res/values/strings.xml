@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">ProCut Studio</string>
+    <string name="brand_header">PRO-CUT STUDIO</string>
+    <string name="brand_tagline">Create. Edit. Perfect.</string>
+    <string name="new_project">New Project</string>
+    <string name="recent_projects">Recent Projects</string>
+    <string name="import_video">Import Video</string>
+    <string name="import_images">Import Images</string>
+    <string name="import_audio">Import Audio</string>
+    <string name="settings">Settings</string>
+    <string name="export">Export</string>
+    <string name="undo">Undo</string>
+    <string name="redo">Redo</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="duplicate">Duplicate</string>
+    <string name="rename">Rename</string>
+    <string name="recover_autosave">Recover Autosaved Project</string>
+    <string name="no_projects_title">Your Studio Canvas Awaits</string>
+    <string name="no_projects_subtitle">Start a new manual edit or import video, image, and audio assets directly from your device.</string>
+    <string name="missing_media_warning">Source media missing or moved. Relink or remove clip.</string>
+    <string name="unsupported_format_error">Unsupported media format. Please choose MP4, MOV, MKV, WEBM, JPG, PNG, WEBP, MP3, WAV, AAC, M4A, or FLAC.</string>
+    <string name="export_no_watermark">Zero Watermark • Hardware Accelerated</string>
+</resources>
